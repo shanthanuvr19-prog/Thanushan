@@ -60,3 +60,15 @@
     padding: 12px 15px;
   }
 }
+.previous-portfolio-button {
+  border: 1px solid var(--gold);
+  color: var(--gold2);
+  background: transparent;
+}
+
+.previous-portfolio-button:hover {
+  background: var(--gold);
+  color: #141414;
+  transform: translateY(-3px);
+}
+
