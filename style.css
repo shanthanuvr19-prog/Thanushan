@@ -13,3 +13,50 @@
 @media(max-width:850px){.nav{gap:16px}.nav a{font-size:9px}.hero{gap:30px}.hero-image-placeholder{height:360px}.project-grid{grid-template-columns:repeat(2,1fr)}.production-grid{grid-template-columns:repeat(3,1fr)}.section-heading{align-items:start;flex-direction:column;gap:12px}.section-heading>p{max-width:520px}}
 @media(max-width:650px){.site-header{height:70px}.menu-toggle{display:block;z-index:2}.nav{display:none;position:absolute;top:69px;left:0;right:0;background:#101419;border-bottom:1px solid var(--line);padding:18px 25px 25px;flex-direction:column;align-items:stretch;gap:0}.nav.open{display:flex}.nav a{padding:13px 0;border-bottom:1px solid #ffffff0c;font-size:10px}.nav-contact{border:0;padding:13px 0!important}.hero{grid-template-columns:1fr;padding-top:75px;padding-bottom:100px;gap:48px}.hero h1{font-size:48px}.hero-art{max-width:390px;justify-self:center}.hero-image-placeholder{height:330px}.scroll-cue{bottom:25px}.about-grid,.experience-grid{grid-template-columns:1fr;gap:20px}.about-section,.section{padding-top:75px;padding-bottom:75px}.section-kicker{margin-bottom:35px}.about-content{padding-top:0}.education-card{margin-top:40px;padding:20px;flex-wrap:wrap}.education-status{margin-left:50px}.work-overview{grid-template-columns:1fr}.overview-card{min-height:190px}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.project-thumb{height:155px}.project-info{padding:12px}.project-info h3{font-size:16px}.production-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.production-grid .project-thumb{height:135px}.production-title h3{font-size:22px}.filter-button{font-size:9px;padding:8px 10px}.contact-bottom{flex-direction:column;gap:9px;margin-top:70px}.footer{flex-wrap:wrap;gap:12px}.footer p{order:3;width:100%}.video-section{padding-left:20px;padding-right:20px}.hero-actions{gap:18px;flex-wrap:wrap}.about-facts{gap:18px}}
 @media(max-width:380px){.project-grid,.production-grid{grid-template-columns:1fr}.project-thumb,.production-grid .project-thumb{height:210px}.hero h1{font-size:41px}}
+/* WhatsApp Contact Button */
+.whatsapp-button {
+  background: #25D366;
+  color: #ffffff;
+  border: 1px solid #25D366;
+}
+
+.whatsapp-button:hover {
+  background: #1da851;
+  transform: translateY(-3px);
+}
+
+/* Floating WhatsApp */
+.whatsapp-float {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  background: #25D366;
+  color: white;
+  border-radius: 50px;
+  font-size: 12px;
+  font-weight: 700;
+  box-shadow: 0 5px 20px #0005;
+  transition: .3s;
+}
+
+.whatsapp-float:hover {
+  background: #1da851;
+  transform: translateY(-4px);
+}
+
+.whatsapp-float b {
+  font-size: 21px;
+}
+
+@media(max-width:650px) {
+  .whatsapp-float {
+    right: 15px;
+    bottom: 15px;
+    padding: 12px 15px;
+  }
+}
